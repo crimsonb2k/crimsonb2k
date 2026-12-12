@@ -1,0 +1,17 @@
+{
+  "name": "github-profile-holo-deck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate:svgs": "node scripts/generate-svgs.mjs",
+    "capture:hero": "node scripts/capture-hero.mjs",
+    "site:dev": "npm --prefix site run dev",
+    "site:build": "npm --prefix site run build"
+  },
+  "devDependencies": {
+    "gifenc": "^1.0.3",
+    "playwright-core": "^1.51.0",
+    "pngjs": "^7.0.0"
+  }
+}

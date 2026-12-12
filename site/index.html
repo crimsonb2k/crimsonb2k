@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS_CORE // 3D Hologram Command Deck</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0e17'/%3E%3Cpolygon points='16,4 27,10 27,22 16,28 5,22 5,10' fill='none' stroke='%2300f0ff' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%238b5cf6'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="holo-canvas"></canvas>
+
+      <!-- Subtle CRT / Hologram scanline grid -->
+      <div class="scanline-overlay" aria-hidden="true"></div>
+
+      <!-- Top Left Identity & Live Telemetry Header -->
+      <header class="hud-panel hud-top-left" id="hud-header">
+        <div class="hud-badge">
+          <span class="pulse-dot"></span>
+          <span id="hud-codename">NEXUS_CORE // V4.2</span>
+        </div>
+        <h1 id="hud-name">Alex Mercer</h1>
+        <p id="hud-title" class="hud-subtitle">AI Systems, Blockchain & Full-Stack Architect</p>
+        <div class="telemetry-strip" id="hud-telemetry"></div>
+      </header>
+
+      <!-- Top Right Quick Actions -->
+      <div class="hud-top-right" id="hud-actions">
+        <button class="hud-btn" id="btn-auto-orbit" title="Toggle auto orbit">
+          <span class="btn-dot active"></span>
+          AUTO-ORBIT: ON
+        </button>
+        <button class="hud-btn" id="btn-reset-view" title="Reset camera to overview">
+          RESET VIEW
+        </button>
+        <a class="hud-btn hud-btn-primary" id="btn-github-link" href="#" target="_blank" rel="noreferrer">
+          GITHUB PROFILE ↗
+        </a>
+      </div>
+
+      <!-- Hover Tooltip -->
+      <div class="hover-tooltip hidden" id="hover-tooltip"></div>
+
+      <!-- Right Telemetry Drawer (opens when clicking any Skill Node, Domain, or Project Card) -->
+      <aside class="hud-panel hud-drawer hidden" id="hud-drawer">
+        <div class="drawer-header">
+          <div>
+            <span class="drawer-eyebrow" id="drawer-eyebrow">TELEMETRY MODULE</span>
+            <h2 id="drawer-title">Domain Title</h2>
+          </div>
+          <button class="close-btn" id="drawer-close" aria-label="Close telemetry panel">✕</button>
+        </div>
+        <p class="drawer-desc" id="drawer-desc"></p>
+        <div class="drawer-body" id="drawer-body"></div>
+        <div class="drawer-footer" id="drawer-footer"></div>
+      </aside>
+
+      <!-- Bottom Navigation Presets -->
+      <nav class="hud-panel hud-bottom-nav" id="hud-nav" aria-label="Command Deck Presets">
+        <button class="nav-pill active" data-preset="overview">OVERVIEW</button>
+        <div class="nav-divider"></div>
+        <div class="nav-domains" id="nav-domains"></div>
+        <div class="nav-divider"></div>
+        <button class="nav-pill" data-preset="projects">PROJECTS</button>
+      </nav>
+
+      <!-- Bottom Left Control Hint -->
+      <div class="hud-hint" id="hud-hint">
+        <span>DRAG</span> Orbit &nbsp;•&nbsp; <span>SCROLL</span> Zoom &nbsp;•&nbsp; <span>CLICK NODE / CARD</span> Inspect
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

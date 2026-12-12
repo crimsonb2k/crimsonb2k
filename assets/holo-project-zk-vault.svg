@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" role="img" aria-label="ZK-Vault Protocol Holographic Project Card">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="100%" stop-color="#131632"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pClip">
+      <rect x="8" y="8" width="584" height="284" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .beam { animation: beamSlide 5s ease-in-out infinite; }
+    @keyframes beamSlide { 0%, 100% { transform: translateX(-180px); } 50% { transform: translateX(620px); } }
+  </style>
+
+  <g clip-path="url(#pClip)">
+    <rect x="8" y="8" width="584" height="284" rx="16" fill="url(#pBg)"/>
+    <rect class="beam" x="0" y="8" width="140" height="284" fill="url(#sweep)"/>
+
+    <!-- Badge -->
+    <rect x="32" y="28" width="176" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.14" stroke="#8b5cf6" stroke-opacity="0.6"/>
+    <text x="44" y="45" class="mono" font-size="11.5" font-weight="700" fill="#8b5cf6">// WEB3 &amp; ZK</text>
+
+    <!-- Floating wireframe emblem -->
+    <g transform="translate(534, 48)">
+      <polygon points="0,-18 16,-9 16,9 0,18 -16,9 -16,-9" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.75">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+      </polygon>
+      <circle r="4" fill="#8b5cf6"/>
+    </g>
+
+    <text x="32" y="92" class="sans" font-size="27" font-weight="800" fill="#ffffff">ZK-Vault Protocol</text>
+    <text x="32" y="122" class="sans" font-size="14" fill="#cbd5e1">Privacy-preserving cross-chain liquidity vault powered</text><text x="32" y="144" class="sans" font-size="14" fill="#cbd5e1">by Circom ZK-SNARK proofs, Solidity ERC-4626 contracts,</text><text x="32" y="166" class="sans" font-size="14" fill="#cbd5e1">and Foundry invariant fuzzing.</text>
+
+    
+        <rect x="32" y="198" width="100" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.45"/>
+        <text x="82" y="215" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e2e8f0">Solidity</text>
+      
+        <rect x="142" y="198" width="100" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.45"/>
+        <text x="192" y="215" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e2e8f0">Foundry</text>
+      
+        <rect x="252" y="198" width="100" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.45"/>
+        <text x="302" y="215" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e2e8f0">Circom</text>
+      
+        <rect x="362" y="198" width="100" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.45"/>
+        <text x="412" y="215" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e2e8f0">Ethers.js</text>
+      
+        <rect x="472" y="198" width="100" height="26" rx="6" fill="#8b5cf6" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.45"/>
+        <text x="522" y="215" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e2e8f0">Rust</text>
+      
+
+    <!-- Metrics footer bar -->
+    <rect x="32" y="242" width="536" height="32" rx="8" fill="#8b5cf6" fill-opacity="0.1" stroke="#8b5cf6" stroke-opacity="0.35"/>
+    <text x="44" y="262" class="mono" font-size="11.5" font-weight="700" fill="#8b5cf6">100% Fuzz Coverage • 38% Gas Saved</text>
+    <text x="556" y="262" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#ffffff">LAUNCH 3D ↗</text>
+  </g>
+
+  <rect x="8" y="8" width="584" height="284" rx="16" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.6"/>
+</svg>

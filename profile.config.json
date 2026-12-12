@@ -1,0 +1,177 @@
+{
+  "identity": {
+    "name": "Alex Mercer",
+    "handle": "crimsonb2k",
+    "codename": "NEXUS_CORE // V4.2",
+    "title": "AI Systems, Blockchain & Full-Stack Architect",
+    "tagline": "Engineering autonomous AI agents, verifiable Web3 protocols, high-throughput C++/Java systems, and immersive 3D web experiences.",
+    "location": "San Francisco, CA // UTC-8",
+    "status": "AVAILABLE FOR IMPACTFUL ROLES & OSS COLLABS",
+    "liveDeckUrl": "https://crimsonb2k.github.io/crimsonb2k/",
+    "repoUrl": "https://github.com/crimsonb2k/crimsonb2k"
+  },
+  "theme": {
+    "background": "#0a0e17",
+    "surface": "#111827",
+    "primary": "#00f0ff",
+    "secondary": "#8b5cf6",
+    "accent": "#38bdf8",
+    "text": "#e2e8f0",
+    "muted": "#94a3b8"
+  },
+  "telemetry": {
+    "yearsActive": "5+",
+    "systemsShipped": "42",
+    "commitsThisYear": "1,480+",
+    "focusAreas": "Agentic AI • EVM/ZK • Systems • 3D Web"
+  },
+  "domains": [
+    {
+      "id": "ai-agents",
+      "label": "AI & Agentic AI",
+      "shortLabel": "AGENTIC AI",
+      "color": "#00f0ff",
+      "ringRadius": 4.4,
+      "ringTilt": [0.38, 0.25, 0.12],
+      "speed": 0.24,
+      "summary": "Multi-agent orchestration, tool-calling protocols, RAG architectures, and production LLM inference pipelines.",
+      "skills": [
+        { "name": "LangGraph / CrewAI", "level": 95, "note": "Stateful multi-agent graphs & supervisor loops" },
+        { "name": "MCP & Tool-Use Agents", "level": 94, "note": "Sandboxed tool routing & deterministic schemas" },
+        { "name": "RAG & Vector Search", "level": 93, "note": "Hybrid BM25 + dense retrieval in Qdrant & pgvector" },
+        { "name": "PyTorch & Transformers", "level": 89, "note": "LoRA fine-tuning, evals & custom embeddings" },
+        { "name": "Gemini & OpenAI APIs", "level": 96, "note": "Multimodal streaming, structured outputs & evals" },
+        { "name": "Prompt & Eval Engineering", "level": 92, "note": "Automated regression suites & guardrail pipelines" }
+      ]
+    },
+    {
+      "id": "blockchain",
+      "label": "Blockchain & Web3",
+      "shortLabel": "BLOCKCHAIN",
+      "color": "#8b5cf6",
+      "ringRadius": 5.5,
+      "ringTilt": [-0.42, 0.35, -0.2],
+      "speed": -0.19,
+      "summary": "EVM smart contract architecture, zero-knowledge primitives, security auditing, and decentralized indexing.",
+      "skills": [
+        { "name": "Solidity & EVM", "level": 94, "note": "Gas-optimized DeFi vaults, ERC-4337 & proxies" },
+        { "name": "Foundry & Hardhat", "level": 93, "note": "Fuzz testing, invariant suites & mainnet forks" },
+        { "name": "ZK Proofs & Circom", "level": 84, "note": "Private state verification & rollup circuits" },
+        { "name": "Ethers.js / Viem / Wagmi", "level": 92, "note": "Type-safe dApp connectors & transaction relays" },
+        { "name": "IPFS & The Graph", "level": 88, "note": "Decentralized storage & real-time subgraph indexing" },
+        { "name": "Smart Contract Security", "level": 90, "note": "Reentrancy guards, formal checks & Slither audits" }
+      ]
+    },
+    {
+      "id": "core-systems",
+      "label": "Core Languages & Systems",
+      "shortLabel": "SYSTEMS",
+      "color": "#38bdf8",
+      "ringRadius": 6.6,
+      "ringTilt": [0.22, -0.45, 0.32],
+      "speed": 0.15,
+      "summary": "High-performance backend engines, strongly typed concurrency, and memory-safe systems programming.",
+      "skills": [
+        { "name": "Python", "level": 97, "note": "Async microservices, FastAPI, AI orchestration & automation" },
+        { "name": "Java", "level": 91, "note": "Spring Boot, JVM concurrency, Kafka & enterprise APIs" },
+        { "name": "C++ (C++20)", "level": 89, "note": "Low-latency engines, lock-free queues & SIMD" },
+        { "name": "TypeScript", "level": 95, "note": "End-to-end type safety across full-stack & SDKs" },
+        { "name": "Rust", "level": 83, "note": "WASM modules, CLI tooling & Solana/systems code" },
+        { "name": "Go", "level": 86, "note": "High-throughput gRPC services & distributed workers" }
+      ]
+    },
+    {
+      "id": "frontend-3d",
+      "label": "Frontend & 3D Web",
+      "shortLabel": "FRONTEND 3D",
+      "color": "#22d3ee",
+      "ringRadius": 7.6,
+      "ringTilt": [-0.28, -0.32, 0.45],
+      "speed": -0.12,
+      "summary": "Interactive WebGL worlds, reactive interfaces, custom shaders, and sub-100ms user experiences.",
+      "skills": [
+        { "name": "React & Next.js", "level": 95, "note": "App Router, RSC, streaming UI & state machines" },
+        { "name": "Three.js & WebGL", "level": 91, "note": "Custom shaders, post-processing bloom & 60fps scenes" },
+        { "name": "GLSL Shaders", "level": 85, "note": "Holographic fresnel fields, noise & particle GPU math" },
+        { "name": "Tailwind CSS & Motion", "level": 94, "note": "Design systems, glassmorphism HUDs & micro-interactions" },
+        { "name": "HTML5 / CSS3 / SVG", "level": 96, "note": "Vector animations, Canvas 2D & accessible semantics" },
+        { "name": "Vite & WebAssembly", "level": 90, "note": "Zero-bloat bundling & native C++/Rust WASM bridges" }
+      ]
+    },
+    {
+      "id": "cloud-infra",
+      "label": "Backend, Cloud & DevOps",
+      "shortLabel": "CLOUD & OPS",
+      "color": "#a78bfa",
+      "ringRadius": 8.6,
+      "ringTilt": [0.52, 0.12, -0.38],
+      "speed": 0.1,
+      "summary": "Resilient cloud-native deployments, distributed databases, observability, and automated CI/CD pipelines.",
+      "skills": [
+        { "name": "FastAPI & Spring Boot", "level": 93, "note": "Production REST/gRPC APIs with OpenAPI contracts" },
+        { "name": "PostgreSQL & Redis", "level": 92, "note": "Query tuning, pgvector, caching & pub/sub streams" },
+        { "name": "Docker & Kubernetes", "level": 90, "note": "Multi-stage containers, Helm charts & autoscaling" },
+        { "name": "AWS / GCP & Terraform", "level": 87, "note": "IaC provisioning, serverless workers & GPU nodes" },
+        { "name": "GraphQL & Kafka", "level": 88, "note": "Event-driven pipelines & federated API schemas" },
+        { "name": "GitHub Actions CI/CD", "level": 94, "note": "Automated testing, security scans & zero-downtime deploys" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "aether-swarm",
+      "name": "AetherSwarm",
+      "category": "Agentic AI",
+      "badge": "AI ORCHESTRATION",
+      "color": "#00f0ff",
+      "description": "Autonomous multi-agent orchestration runtime with deterministic MCP tool sandboxing, cyclic memory graphs, and real-time execution telemetry.",
+      "stack": ["Python", "LangGraph", "MCP", "FastAPI", "Qdrant", "TypeScript"],
+      "metrics": "1.8k+ Stars • <120ms Tool Dispatch",
+      "repoUrl": "https://github.com/crimsonb2k/aether-swarm",
+      "demoUrl": "https://crimsonb2k.github.io/crimsonb2k/#aether-swarm"
+    },
+    {
+      "id": "zk-vault",
+      "name": "ZK-Vault Protocol",
+      "category": "Blockchain",
+      "badge": "WEB3 & ZK",
+      "color": "#8b5cf6",
+      "description": "Privacy-preserving cross-chain liquidity vault powered by Circom ZK-SNARK proofs, Solidity ERC-4626 contracts, and Foundry invariant fuzzing.",
+      "stack": ["Solidity", "Foundry", "Circom", "Ethers.js", "Rust", "The Graph"],
+      "metrics": "100% Fuzz Coverage • 38% Gas Saved",
+      "repoUrl": "https://github.com/crimsonb2k/zk-vault-protocol",
+      "demoUrl": "https://crimsonb2k.github.io/crimsonb2k/#zk-vault"
+    },
+    {
+      "id": "hyperion-engine",
+      "name": "Hyperion Compute",
+      "category": "Core Systems",
+      "badge": "C++ / JAVA",
+      "color": "#38bdf8",
+      "description": "Ultra-low-latency distributed task & inference router combining a C++20 lock-free core engine with a Java Spring Boot control plane.",
+      "stack": ["C++20", "Java", "Spring Boot", "gRPC", "Redis", "Docker"],
+      "metrics": "250k+ ops/sec • 0.4ms p99 Latency",
+      "repoUrl": "https://github.com/crimsonb2k/hyperion-compute",
+      "demoUrl": "https://crimsonb2k.github.io/crimsonb2k/#hyperion-engine"
+    },
+    {
+      "id": "nexus-holodeck",
+      "name": "Nexus Holo-Deck",
+      "category": "3D Web",
+      "badge": "THREE.JS / GLSL",
+      "color": "#22d3ee",
+      "description": "Real-time WebGL Hologram Command Deck with custom Fresnel shaders, UnrealBloom post-processing, interactive orbital nodes, and GitHub SVG sync.",
+      "stack": ["Three.js", "GLSL", "Vite", "TypeScript", "SVG", "GitHub Actions"],
+      "metrics": "60 FPS WebGL • Auto-Synced README",
+      "repoUrl": "https://github.com/crimsonb2k/crimsonb2k",
+      "demoUrl": "https://crimsonb2k.github.io/crimsonb2k/"
+    }
+  ],
+  "socials": [
+    { "label": "Launch 3D Deck", "url": "https://crimsonb2k.github.io/crimsonb2k/", "color": "#00f0ff" },
+    { "label": "GitHub", "url": "https://github.com/crimsonb2k", "color": "#8b5cf6" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/crimsonb2k", "color": "#38bdf8" },
+    { "label": "X / Twitter", "url": "https://x.com/crimsonb2k", "color": "#a78bfa" },
+    { "label": "Email", "url": "mailto:hello@crimsonb2k.dev", "color": "#22d3ee" }
+  ]
+}
